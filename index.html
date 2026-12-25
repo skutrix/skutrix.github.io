@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skutrix: AI software that leaves the decisions to you</title>
+    <meta name="description" content="Skutrix makes AI software that takes on the routine work and leaves the decisions to you. Meet Skutrix Books, bookkeeping on your own computer." />
+    <link rel="canonical" href="https://skutrix.github.io/" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icon-96.png" type="image/png" sizes="96x96" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14161f" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="Skutrix: AI software that leaves the decisions to you" />
+    <meta property="og:description" content="AI software that takes on the routine work and leaves the decisions to you." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://skutrix.github.io/" />
+    <meta property="og:site_name" content="Skutrix" />
+    <meta property="og:image" content="https://skutrix.github.io/books/preview.png" />
+    <meta property="og:image:alt" content="Skutrix Books. Your AI assistant does the bookkeeping. You make the decisions." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Google takes the name it shows for this address, /books/ included, from here. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          { "@type": "WebSite", "name": "Skutrix", "alternateName": "Skutrix Books", "url": "https://skutrix.github.io/" },
+          { "@type": "Organization", "name": "Skutrix Inc", "url": "https://skutrix.com/", "logo": "https://skutrix.github.io/icon-180.png", "sameAs": "https://github.com/skutrix" }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --ink: light-dark(#1b1e2e, #eceef6);
+        --muted: light-dark(#565b70, #a9aec2);
+        --surface: light-dark(#ffffff, #14161f);
+        --paper: light-dark(#f5f6fb, #1b1e2a);
+        --line: light-dark(#dde0ec, #30344a);
+        --accent: light-dark(#3e478a, #aeb6f2);
+        --on-accent: light-dark(#ffffff, #14161f);
+      }
+      * { box-sizing: border-box; margin: 0; }
+      body { background: var(--surface); color: var(--ink); font: 1.0625rem/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .wrap { max-width: 68rem; margin-inline: auto; padding-inline: 1.25rem; }
+      .brand { padding-block: 1.5rem; }
+      /* The logo is dark blue, which a dark page would swallow. */
+      @media (prefers-color-scheme: dark) { .brand img { filter: brightness(0) invert(1); } }
+      h1 { max-width: 19em; padding-block: 3.5rem 3rem; font-size: clamp(1.9rem, 4.4vw, 3rem); line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+      .product { display: grid; grid-template-columns: 1fr 1.35fr; gap: 3rem; align-items: center; padding: 3rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--paper); }
+      h2 { font-size: 1.6rem; line-height: 1.25; }
+      .product p { margin-block: 0.75rem 1.5rem; color: var(--muted); }
+      .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
+      a { color: var(--accent); }
+      .button { padding: 0.65rem 1.2rem; border-radius: 0.45rem; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; }
+      a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+      img { display: block; max-width: 100%; height: auto; }
+      .shot { border: 1px solid var(--line); border-radius: 0.6rem; }
+      footer { padding-block: 3rem; color: var(--muted); font-size: 0.95rem; }
+      @media (width < 52rem) {
+        h1 { padding-block: 2rem; }
+        .product { grid-template-columns: 1fr; gap: 2rem; padding: 1.5rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap brand"><img src="/logo.svg" width="162" height="36" alt="Skutrix" /></header>
+    <main class="wrap">
+      <h1>AI software that takes on the routine work and leaves the decisions to you.</h1>
+      <section class="product">
+        <div>
+          <h2>Skutrix Books</h2>
+          <p>Your AI assistant does the bookkeeping, on your own computer. It sorts transactions, matches invoices and reconciles with the bank. You decide what is left. Free for your own business.</p>
+          <div class="actions">
+            <a class="button" href="/books/">See Skutrix Books</a>
+            <a href="/books/download/">Download</a>
+          </div>
+        </div>
+        <img class="shot" src="/books.webp" width="1440" height="901" alt="The Home page of Skutrix Books, with the books of an invented company." />
+      </section>
+    </main>
+    <footer class="wrap">Copyright 2026 Skutrix Inc. More about the company at <a href="https://skutrix.com/">skutrix.com</a> and <a href="https://github.com/skutrix">on GitHub</a>. This page sets no cookies and does not track you.</footer>
+  </body>
+</html>
